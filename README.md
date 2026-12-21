@@ -9,6 +9,10 @@ Meus estudos para me tornar AI Engineer: notebooks das aulas, materiais de consu
 | 1 | Anatomia de um prompt de produção | [aula-01](aulas/aula-01-anatomia-de-um-prompt.ipynb) |
 | 2 | Validar o JSON do modelo com Pydantic | [aula-02](aulas/aula-02-validar-json-com-pydantic.ipynb) |
 
+## Cursos
+
+- [IBM Generative AI Engineering](cursos-ibm/README.md): um notebook para cada um dos 16 cursos
+
 ## Materiais
 
 - [Manual de prompts](materiais/manual-de-prompts.md): prompt para uma tarefa e prompt para um agente
@@ -16,6 +20,7 @@ Meus estudos para me tornar AI Engineer: notebooks das aulas, materiais de consu
 ## Como a pasta funciona
 
 - `aulas/`: um notebook por aula, com explicação, código comentado, exercícios e respostas.
+- `cursos-ibm/`: anotações e progresso do certificado da IBM.
 - `materiais/`: guias e resumos para consulta.
 - `projetos/`: um diretório por projeto, criado quando o primeiro começar.
 
