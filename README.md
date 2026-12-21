@@ -15,6 +15,7 @@ Meus estudos para me tornar AI Engineer: notebooks das aulas, materiais de consu
 
 ## Materiais
 
+- [Curso rápido de Git e GitHub](materiais/curso-rapido-de-git.md): nove lições práticas e uma cola de comandos
 - [Manual de prompts](materiais/manual-de-prompts.md): prompt para uma tarefa e prompt para um agente
 
 ## Como a pasta funciona
