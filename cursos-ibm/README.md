@@ -4,8 +4,8 @@ Acompanhamento do [certificado profissional da IBM no Coursera](https://www.cour
 
 | # | Curso | Horas | Status |
 |---|---|---|---|
-| 1 | [AI Foundations: How Artificial Intelligence Works](01-fundamentos-de-ia.ipynb) | 13 h | Concluído |
-| 2 | [Generative AI Essentials: From Fundamentals to Real-World Applications](02-ia-generativa-essencial.ipynb) | 8 h | Concluído |
+| 1 | [AI Foundations: How Artificial Intelligence Works](01-fundamentos-de-ia.ipynb) | 13 h | Pulado |
+| 2 | [Generative AI Essentials: From Fundamentals to Real-World Applications](02-ia-generativa-essencial.ipynb) | 8 h | Pulado |
 | 3 | [Prompt Engineering for Generative AI: Build Better AI Prompts](03-prompt-engineering.ipynb) | 10 h | Próximo |
 | 4 | [Python for Data Science & AI: Hands-On Development](04-python-para-dados-e-ia.ipynb) | 24 h | A fazer |
 | 5 | [Build & Deploy AI Applications with Python & Flask](05-apps-de-ia-com-flask.ipynb) | 12 h | A fazer |
