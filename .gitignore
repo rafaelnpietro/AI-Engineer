@@ -1,0 +1,22 @@
+# Fica só no computador
+_privado/
+
+# Credenciais
+.env
+.env.*
+*.key
+*.pem
+
+# Dados
+*.csv
+*.xlsx
+*.xls
+*.db
+*.sqlite
+
+# Python e editor
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
